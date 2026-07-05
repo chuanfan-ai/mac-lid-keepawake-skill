@@ -1,0 +1,8 @@
+.DS_Store
+dist/
+build/
+*.xcuserdata
+*.swiftdoc
+*.swiftmodule
+*.swiftsourceinfo
+AppIcon.iconset/

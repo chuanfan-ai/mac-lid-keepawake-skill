@@ -1,0 +1,8 @@
+interface:
+  display_name: "Mac 合盖继续工作"
+  short_description: "生成合盖运行且自动灭屏的 macOS 小应用"
+  brand_color: "#111111"
+  default_prompt: "Use $mac-lid-keepawake to build a local macOS app that keeps my MacBook running with the lid closed and turns the display off."
+
+policy:
+  allow_implicit_invocation: true
